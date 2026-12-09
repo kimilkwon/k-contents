@@ -1,0 +1,28 @@
+{
+  "activePlayer": {
+    "riotId": "훈수받는사람#KR1",
+    "level": 7,
+    "currentGold": 1340.5,
+    "championStats": {"currentHealth": 412.0, "maxHealth": 1180.0}
+  },
+  "allPlayers": [
+    {"riotId": "훈수받는사람#KR1", "riotIdGameName": "훈수받는사람", "championName": "가렌", "team": "ORDER", "position": "TOP", "level": 7, "isDead": false, "respawnTimer": 0,
+     "scores": {"kills": 1, "deaths": 3, "assists": 0, "creepScore": 58},
+     "items": [{"displayName": "도란의 방패"}, {"displayName": "장화"}]},
+    {"riotId": "아군정글#KR1", "riotIdGameName": "아군정글", "championName": "리 신", "team": "ORDER", "position": "JUNGLE", "level": 6, "isDead": true, "respawnTimer": 14.2,
+     "scores": {"kills": 2, "deaths": 2, "assists": 1, "creepScore": 61},
+     "items": [{"displayName": "장화"}]},
+    {"riotId": "상대탑#KR1", "riotIdGameName": "상대탑", "championName": "다리우스", "team": "CHAOS", "position": "TOP", "level": 9, "isDead": false, "respawnTimer": 0,
+     "scores": {"kills": 4, "deaths": 0, "assists": 1, "creepScore": 92},
+     "items": [{"displayName": "도란의 검"}, {"displayName": "삼위일체"}]},
+    {"riotId": "상대정글#KR1", "riotIdGameName": "상대정글", "championName": "비에고", "team": "CHAOS", "position": "JUNGLE", "level": 7, "isDead": false, "respawnTimer": 0,
+     "scores": {"kills": 2, "deaths": 1, "assists": 3, "creepScore": 70},
+     "items": [{"displayName": "장화"}]}
+  ],
+  "events": {"Events": [
+    {"EventID": 0, "EventName": "GameStart", "EventTime": 0.0},
+    {"EventID": 1, "EventName": "ChampionKill", "EventTime": 610.0, "KillerName": "상대탑", "VictimName": "훈수받는사람", "Assisters": ["상대정글"]},
+    {"EventID": 2, "EventName": "DragonKill", "EventTime": 640.0, "KillerName": "상대정글", "DragonType": "Fire", "Stolen": "False", "Assisters": []}
+  ]},
+  "gameData": {"gameMode": "CLASSIC", "gameTime": 655.3, "mapName": "Map11"}
+}
